@@ -2,20 +2,28 @@ media:
   input: assets/images
   output: /assets/images
 content:
-  - name: site
-    label: "網站內容"
+  - name: settings
+    label: "基本設定"
     type: file
-    path: _data/site.yml
+    path: _data/settings.yml
     fields:
-      - name: accent
-        label: "主色（色碼，例如 3FC4B2 前面加井字號）"
-        type: string
       - name: brand
         label: "左上角名字"
         type: string
       - name: seo_title
         label: "瀏覽器分頁標題"
         type: string
+      - name: accent
+        label: "主色（色碼，例如 3FC4B2 前面加井字號）"
+        type: string
+      - name: footer
+        label: "頁尾文字"
+        type: string
+  - name: hero
+    label: "首頁開頭"
+    type: file
+    path: _data/hero.yml
+    fields:
       - name: eyebrow
         label: "標語上方小字"
         type: string
@@ -39,7 +47,12 @@ content:
           - name: label
             label: "說明"
             type: string
-      - name: services
+  - name: services
+    label: "服務項目"
+    type: file
+    path: _data/services.yml
+    fields:
+      - name: items
         label: "服務項目"
         type: object
         list: true
@@ -50,7 +63,12 @@ content:
           - name: description
             label: "說明"
             type: text
-      - name: works
+  - name: works
+    label: "精選作品"
+    type: file
+    path: _data/works.yml
+    fields:
+      - name: items
         label: "精選作品"
         type: object
         list: true
@@ -77,8 +95,13 @@ content:
           - name: link
             label: "影片或貼文連結（選填）"
             type: string
-      - name: process
-        label: "合作流程"
+  - name: process
+    label: "合作流程"
+    type: file
+    path: _data/process.yml
+    fields:
+      - name: steps
+        label: "流程步驟"
         type: object
         list: true
         fields:
@@ -89,13 +112,18 @@ content:
             label: "說明"
             type: text
       - name: gear
-        label: "器材與工具"
+        label: "器材與工具標籤"
         type: string
         list: true
-      - name: contact_title
+  - name: contact
+    label: "聯絡資訊"
+    type: file
+    path: _data/contact.yml
+    fields:
+      - name: title
         label: "聯絡區標題"
         type: string
-      - name: contact_text
+      - name: text
         label: "聯絡區說明"
         type: text
       - name: email
@@ -112,7 +140,4 @@ content:
         type: string
       - name: instagram_url
         label: "IG 網址"
-        type: string
-      - name: footer
-        label: "頁尾文字"
         type: string
