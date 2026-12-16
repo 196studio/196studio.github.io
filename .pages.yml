@@ -1,6 +1,6 @@
 media:
-  input: assets/images
-  output: /assets/images
+  input: assets
+  output: /assets
 content:
   - name: settings
     label: "基本設定"
@@ -83,8 +83,11 @@ content:
             label: "說明"
             type: text
           - name: image
-            label: "作品圖（橫式 4:3）"
+            label: "作品圖（直式 4:5）／影片封面"
             type: image
+          - name: video
+            label: "作品影片 MP4（上傳到 videos 資料夾，建議 20MB 以下）"
+            type: file
           - name: youtube
             label: "YouTube 影片網址（有填就播影片，取代作品圖）"
             type: string
