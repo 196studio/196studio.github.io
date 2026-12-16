@@ -1,22 +1,65 @@
 items:
-  - title: 怪獸避震器｜品牌商品視覺
-    category: 商品攝影 · 短影音
-    description: 台灣自主研發製造的後避震器品牌。負責商品棚拍、實車照與 FB / IG 長期內容經營。
-    image: ""
+  - title: 怪獸避震器｜品牌形象短影音
+    category: 短影音剪輯 · 品牌形象
+    description: 台灣自主研發製造的後避震器品牌。從腳本、拍攝到剪輯，用一支短片說清楚「怪獸是做什麼的」。
+    image: /assets/images/monster-brand-video-poster.jpg
+    video: /assets/videos/monster-brand.mp4
     youtube: ""
     vertical: true
     link: ""
-  - title: DRAGON RACE D67｜鍛造輪框文宣
-    category: 廣告攝影 · 海報設計
-    description: 為鍛造輪框新品製作宣傳海報與版面，突顯鍛造工藝與輕量化賣點。
-    image: ""
+  - title: COLT 526R｜鍛造輪框新品預告
+    category: 短影音剪輯 · 新品上市
+    description: 新品上市前的直式預告短片，搭配社群限動與貼文同步曝光。
+    image: /assets/images/colt-526r-video-poster.jpg
+    video: /assets/videos/colt-526r.mp4
     youtube: ""
     vertical: true
     link: ""
-  - title: 車行實地拜訪｜系列影片
-    category: 系列短影音 · 紀實
-    description: 跟著業務走訪各地車行，記錄安裝與交流現場，用真實畫面建立信任。
-    image: ""
+  - title: COLT 526R｜品牌主視覺
+    category: 廣告視覺 · 平面設計
+    description: 鍛造工藝與輕量化為主軸的新品主視覺，用於社群與通路宣傳。
+    image: /assets/images/colt-526r-drg.jpg
+    video: ""
+    youtube: ""
+    vertical: true
+    link: ""
+  - title: COLT X816｜產品視覺
+    category: 商品攝影 · 廣告視覺
+    description: 五軸 CNC 鍛造輪框的產品視覺，突顯金屬質感與細節。
+    image: /assets/images/colt-x816.jpg
+    video: ""
+    youtube: ""
+    vertical: true
+    link: ""
+  - title: DRAGON RACE D67｜鍛造輪框短影音
+    category: 短影音剪輯 · 商品動態
+    description: 以光影與特寫呈現鍛造輪框的線條與質感。
+    image: /assets/images/dragon-d67-video-poster.jpg
+    video: /assets/videos/dragon-d67.mp4
+    youtube: ""
+    vertical: true
+    link: ""
+  - title: DRAGON RACE D721｜產品主視覺
+    category: 廣告視覺 · 實車攝影
+    description: 實車搭配的新品主視覺，用於上市宣傳。
+    image: /assets/images/dragon-d721.jpg
+    video: ""
+    youtube: ""
+    vertical: true
+    link: ""
+  - title: DRAGON RACE 碟盤｜量產紀錄短影音
+    category: 短影音剪輯 · 紀實
+    description: 記錄碟盤包裝與量產出貨的現場，用真實畫面建立信任。
+    image: /assets/images/dragon-disc-video-poster.jpg
+    video: /assets/videos/dragon-disc.mp4
+    youtube: ""
+    vertical: true
+    link: ""
+  - title: DRAGON RACE MAMBA 碟盤｜產品視覺
+    category: 商品攝影 · 廣告視覺
+    description: 碟盤產品視覺，用於新品貼文與通路宣傳。
+    image: /assets/images/dragon-disc-mamba.jpg
+    video: ""
     youtube: ""
     vertical: true
     link: ""
