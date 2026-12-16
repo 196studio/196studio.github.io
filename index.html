@@ -1,23 +1,23 @@
 ---
 layout: null
 ---
-{%- assign s = site.data.site -%}
+{%- assign cfg = site.data.settings -%}{%- assign hero = site.data.hero -%}{%- assign ct = site.data.contact -%}
 <!doctype html>
 <html lang="zh-Hant">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{{ s.seo_title | escape }}</title>
-<meta name="description" content="{{ s.intro | strip_newlines | escape }}">
-<meta property="og:title" content="{{ s.seo_title | escape }}">
-<meta property="og:description" content="{{ s.intro | strip_newlines | escape }}">
-{%- if s.hero_image != "" and s.hero_image %}
-<meta property="og:image" content="{{ s.hero_image | absolute_url }}">
+<title>{{ cfg.seo_title | escape }}</title>
+<meta name="description" content="{{ hero.intro | strip_newlines | escape }}">
+<meta property="og:title" content="{{ cfg.seo_title | escape }}">
+<meta property="og:description" content="{{ hero.intro | strip_newlines | escape }}">
+{%- if hero.hero_image != "" and hero.hero_image %}
+<meta property="og:image" content="{{ hero.hero_image | absolute_url }}">
 {%- endif %}
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
 <style>
-:root{--accent:{{ s.accent | default: "#3FC4B2" }};--bg:#0E0F11;--card:#16181C;--line:#25282E;--muted:#A9ACB3;--text:#F2F2F0}
+:root{--accent:{{ cfg.accent | default: "#3FC4B2" }};--bg:#0E0F11;--card:#16181C;--line:#25282E;--muted:#A9ACB3;--text:#F2F2F0}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
 body{margin:0;background:var(--bg);color:var(--text);font-family:'Noto Sans TC',system-ui,sans-serif}
@@ -41,7 +41,7 @@ h2{margin:0 0 40px;font-size:40px;font-weight:900}
 <body>
 
 <header class="wrap" style="padding-top:24px;padding-bottom:24px;display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;align-items:center">
-<div style="font-weight:900;font-size:22px;letter-spacing:.08em">{{ s.brand | escape }}<span style="color:var(--accent)">.</span></div>
+<div style="font-weight:900;font-size:22px;letter-spacing:.08em">{{ cfg.brand | escape }}<span style="color:var(--accent)">.</span></div>
 <nav style="display:flex;flex-wrap:wrap;gap:24px;font-size:15px">
 <a href="#services" style="color:#C9CBD0;text-decoration:none">服務</a>
 <a href="#works" style="color:#C9CBD0;text-decoration:none">作品</a>
@@ -52,22 +52,22 @@ h2{margin:0 0 40px;font-size:40px;font-weight:900}
 
 <section class="wrap" style="padding-top:64px;padding-bottom:80px;display:flex;flex-wrap:wrap;gap:48px;align-items:center">
 <div style="flex:1 1 480px;min-width:0;display:flex;flex-direction:column;gap:24px">
-<p class="eyebrow" style="margin:0">{{ s.eyebrow | escape }}</p>
-<h1 style="margin:0;font-size:clamp(40px,6vw,72px);line-height:1.15;font-weight:900">{{ s.headline | escape | newline_to_br }}</h1>
-<p class="muted" style="margin:0;font-size:18px;line-height:1.8;max-width:560px">{{ s.intro | escape }}</p>
+<p class="eyebrow" style="margin:0">{{ hero.eyebrow | escape }}</p>
+<h1 style="margin:0;font-size:clamp(40px,6vw,72px);line-height:1.15;font-weight:900">{{ hero.headline | escape | newline_to_br }}</h1>
+<p class="muted" style="margin:0;font-size:18px;line-height:1.8;max-width:560px">{{ hero.intro | escape }}</p>
 <div style="display:flex;flex-wrap:wrap;gap:16px;margin-top:8px">
 <a href="#works" class="btn" style="background:var(--accent);color:#111">看作品</a>
 <a href="#contact" class="btn" style="border:1px solid #3A3D44;color:var(--text);font-weight:500">聊聊合作</a>
 </div>
 </div>
 <figure class="ph" style="flex:1 1 420px;min-width:0;aspect-ratio:4/5;border-radius:12px">
-{%- if s.hero_image and s.hero_image != "" %}<img src="{{ s.hero_image | relative_url }}" alt="{{ s.brand | escape }} 代表作品">{% else %}主視覺：代表作品照片{% endif -%}
+{%- if hero.hero_image and hero.hero_image != "" %}<img src="{{ hero.hero_image | relative_url }}" alt="{{ cfg.brand | escape }} 代表作品">{% else %}主視覺：代表作品照片{% endif -%}
 </figure>
 </section>
 
 <section style="border-top:1px solid #22252A;border-bottom:1px solid #22252A">
 <div class="wrap grid" style="padding-top:32px;padding-bottom:32px;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:24px">
-{%- for st in s.stats %}
+{%- for st in hero.stats %}
 <div><div class="en" style="font-size:36px;font-weight:700;color:var(--accent)">{{ st.number | escape }}</div><div class="muted" style="font-size:14px;margin-top:4px">{{ st.label | escape }}</div></div>
 {%- endfor %}
 </div>
@@ -77,7 +77,7 @@ h2{margin:0 0 40px;font-size:40px;font-weight:900}
 <p class="eyebrow">SERVICES</p>
 <h2>我能幫你做什麼</h2>
 <div class="grid" style="grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr))">
-{%- for sv in s.services %}
+{%- for sv in site.data.services.items %}
 {%- assign i = forloop.index0 | modulo: 6 %}
 <div class="card">
 <svg aria-hidden="true" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" style="color:var(--accent)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
@@ -101,7 +101,7 @@ h2{margin:0 0 40px;font-size:40px;font-weight:900}
 <p class="eyebrow">SELECTED WORKS</p>
 <h2>精選作品</h2>
 <div class="grid" style="grid-template-columns:repeat(auto-fill,minmax(min(100%,320px),1fr));gap:28px;align-items:start">
-{%- for w in s.works %}
+{%- for w in site.data.works.items %}
 <article class="work" style="display:flex;flex-direction:column;gap:14px">
 {%- assign yt = w.youtube | default: "" | strip -%}
 {%- assign vid = "" -%}
@@ -133,29 +133,29 @@ h2{margin:0 0 40px;font-size:40px;font-weight:900}
 <p class="eyebrow">PROCESS</p>
 <h2>合作流程</h2>
 <ol class="grid" style="list-style:none;margin:0;padding:0;grid-template-columns:repeat(auto-fit,minmax(220px,1fr))">
-{%- for p in s.process %}
+{%- for p in site.data.process.steps %}
 <li class="step" style="border-top:2px solid var(--accent);padding-top:20px"><div class="en muted" style="font-size:14px">{% if forloop.index < 10 %}0{% endif %}{{ forloop.index }}</div><h3 style="margin:8px 0;font-size:20px">{{ p.title | escape }}</h3><p>{{ p.description | escape }}</p></li>
 {%- endfor %}
 </ol>
 <div style="margin-top:48px;display:flex;flex-wrap:wrap;gap:12px;font-size:14px;color:#C9CBD0">
-{%- for g in s.gear %}<span class="pill">{{ g | escape }}</span>{% endfor %}
+{%- for g in site.data.process.gear %}<span class="pill">{{ g | escape }}</span>{% endfor %}
 </div>
 </section>
 
 <section id="contact" class="wrap" style="padding-top:80px;padding-bottom:96px">
 <div style="background:var(--card);border:1px solid var(--line);border-radius:16px;padding:56px 40px;display:flex;flex-wrap:wrap;gap:40px;justify-content:space-between;align-items:center">
 <div style="flex:1 1 420px;min-width:0">
-<h2 style="margin:0 0 12px;font-size:36px">{{ s.contact_title | escape }}</h2>
-<p class="muted" style="margin:0;font-size:17px;line-height:1.7">{{ s.contact_text | escape }}</p>
+<h2 style="margin:0 0 12px;font-size:36px">{{ ct.title | escape }}</h2>
+<p class="muted" style="margin:0;font-size:17px;line-height:1.7">{{ ct.text | escape }}</p>
 </div>
 <div style="flex:0 1 360px;display:flex;flex-direction:column;gap:12px;font-size:16px">
-{%- if s.email != "" %}<div>Email：<a href="mailto:{{ s.email | escape }}">{{ s.email | escape }}</a></div>{% endif %}
-{%- if s.line_id != "" %}<div>LINE：{{ s.line_id | escape }}</div>{% endif %}
-{%- if s.phone != "" %}<div>電話：<a href="tel:{{ s.phone | remove: ' ' | remove: '-' | escape }}">{{ s.phone | escape }}</a></div>{% endif %}
-{%- if s.instagram != "" %}<div>Instagram：{% if s.instagram_url != "" %}<a href="{{ s.instagram_url | escape }}" target="_blank" rel="noopener">{{ s.instagram | escape }}</a>{% else %}{{ s.instagram | escape }}{% endif %}</div>{% endif %}
+{%- if ct.email != "" %}<div>Email：<a href="mailto:{{ ct.email | escape }}">{{ ct.email | escape }}</a></div>{% endif %}
+{%- if ct.line_id != "" %}<div>LINE：{{ ct.line_id | escape }}</div>{% endif %}
+{%- if ct.phone != "" %}<div>電話：<a href="tel:{{ ct.phone | remove: ' ' | remove: '-' | escape }}">{{ ct.phone | escape }}</a></div>{% endif %}
+{%- if ct.instagram != "" %}<div>Instagram：{% if ct.instagram_url != "" %}<a href="{{ ct.instagram_url | escape }}" target="_blank" rel="noopener">{{ ct.instagram | escape }}</a>{% else %}{{ ct.instagram | escape }}{% endif %}</div>{% endif %}
 </div>
 </div>
-<p style="margin:40px 0 0;text-align:center;font-size:13px;color:#7C8088">{{ s.footer | escape }}</p>
+<p style="margin:40px 0 0;text-align:center;font-size:13px;color:#7C8088">{{ cfg.footer | escape }}</p>
 </section>
 
 </body>
