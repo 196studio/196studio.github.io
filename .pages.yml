@@ -88,6 +88,10 @@ content:
           - name: video
             label: "作品影片 MP4（上傳到 videos 資料夾，建議 20MB 以下）"
             type: file
+          - name: gallery
+            label: "更多照片（相簿，可放多張）"
+            type: image
+            list: true
           - name: youtube
             label: "YouTube 影片網址（有填就播影片，取代作品圖）"
             type: string
