@@ -1,0 +1,78 @@
+accent: "#3FC4B2"
+brand: SAM
+seo_title: Sam 作品集｜機車改裝產業 攝影・影片・企劃
+eyebrow: MOTORCYCLE AFTERMARKET · PHOTO · VIDEO · PLANNING
+headline: |-
+  讓你的產品
+  在車行和社群
+  都被看見
+intro: 我是 Sam，在台灣機車改裝產業擔任企劃、攝影與影片剪輯。從商品拍攝、短影音到海報與社群企劃，一個人把「拍得好看」和「賣得出去」接在一起。
+hero_image: ""
+stats:
+  - number: 7 年
+    label: 深耕機車避震器品牌
+  - number: 100+
+    label: 合作車行通路
+  - number: 2 支 / 週
+    label: FB、IG 短影音產出節奏
+  - number: 一條龍
+    label: 企劃 → 拍攝 → 剪輯 → 上架
+services:
+  - title: 商品攝影
+    description: 避震器、輪框等零件的棚拍與實車情境照，細節質感一次到位。
+  - title: 短影音拍攝剪輯
+    description: Reels、FB 直式短片，從腳本、拍攝到調色剪輯，適合社群投放。
+  - title: 海報與文宣設計
+    description: 新品上市海報、車行店頭 DM、社群圖卡，統一品牌視覺。
+  - title: 品牌與社群企劃
+    description: 懂車行通路也懂消費者，規劃內容讓車主主動指名你的產品。
+works:
+  - title: 怪獸避震器｜品牌商品視覺
+    category: 商品攝影 · 社群
+    description: 台灣自主研發製造的後避震器品牌。負責商品棚拍、實車照與 FB / IG 長期內容經營。
+    image: ""
+    youtube: ""
+    vertical: true
+    link: ""
+  - title: DRAGON RACE D67｜鍛造輪框文宣
+    category: 海報設計 · 商品攝影
+    description: 為鍛造輪框新品製作宣傳海報與版面，突顯鍛造工藝與輕量化賣點。
+    image: ""
+    youtube: ""
+    vertical: true
+    link: ""
+  - title: 車行實地拜訪｜系列影片
+    category: 系列短影音 · 紀實
+    description: 跟著業務走訪各地車行，記錄安裝與交流現場，用真實畫面建立通路信任。
+    image: ""
+    youtube: ""
+    vertical: true
+    link: ""
+  - title: ZRX 避震器｜新品前導宣傳
+    category: 新品企劃 · Instagram
+    description: 開發階段即在 IG 規劃前導內容，逐步揭露產品細節、累積車主期待。
+    image: ""
+    youtube: ""
+    vertical: true
+    link: ""
+process:
+  - title: 需求訪談
+    description: 了解產品賣點、目標客群與上架通路。
+  - title: 企劃提案
+    description: 提出腳本、分鏡與拍攝清單，確認後開拍。
+  - title: 拍攝製作
+    description: 棚拍或實車外拍，後製調色與剪輯。
+  - title: 交付與上架
+    description: 依各平台尺寸輸出，可協助社群排程。
+gear:
+  - Sony A7M4
+  - DaVinci Resolve 調色剪輯
+  - Instagram / Facebook 經營
+contact_title: 有新品要上市？一起聊聊。
+contact_text: 歡迎機車零件、改裝品牌與周邊廠商來信洽詢，報價依案件內容另議。
+email: ""
+line_id: ""
+phone: ""
+instagram: ""
+instagram_url: ""
+footer: © 2026 Sam · 新北市
