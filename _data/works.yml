@@ -1,9 +1,25 @@
 items:
+  - title: 老蕭炒飯｜店家形象短影音
+    category: 短影音剪輯 · 美食店家
+    description: 跟著老闆娘介紹招牌炒飯與用料，用親切的口吻拉近和客人的距離。
+    image: /assets%202/images/food-laoxiao-video-poster.jpg
+    video: /assets%202/videos/food-laoxiao.mp4
+    youtube: ""
+    vertical: true
+    link: ""
   - title: 怪獸避震器｜品牌形象短影音
     category: 短影音剪輯 · 品牌形象
     description: 台灣自主研發製造的後避震器品牌。從腳本、拍攝到剪輯，用一支短片說清楚「怪獸是做什麼的」。
     image: /assets/images/monster-brand-video-poster.jpg
     video: /assets/videos/monster-brand.mp4
+    youtube: ""
+    vertical: true
+    link: ""
+  - title: 籃球比賽｜精華短片
+    category: 運動紀錄 · 短影音
+    description: 場邊跟拍比賽節奏，剪成適合社群分享的精華短片。
+    image: /assets%202/images/sports-basketball-video-poster.jpg
+    video: /assets%202/videos/sports-basketball.mp4
     youtube: ""
     vertical: true
     link: ""
@@ -15,18 +31,18 @@ items:
     youtube: ""
     vertical: true
     link: ""
-  - title: COLT 526R｜品牌主視覺
-    category: 廣告視覺 · 平面設計
-    description: 鍛造工藝與輕量化為主軸的新品主視覺，用於社群與通路宣傳。
-    image: /assets/images/colt-526r-drg.jpg
+  - title: 重慶｜城市夜景旅拍
+    category: 旅遊攝影 · 城市夜景
+    description: 旅途中記錄的山城夜色，霓虹與江景交織的城市風景。
+    image: /assets%202/images/travel-chongqing-night-1.jpg
     video: ""
     youtube: ""
     vertical: true
     link: ""
-  - title: COLT X816｜產品視覺
-    category: 商品攝影 · 廣告視覺
-    description: 五軸 CNC 鍛造輪框的產品視覺，突顯金屬質感與細節。
-    image: /assets/images/colt-x816.jpg
+  - title: COLOURY 單車工具｜商品攝影
+    category: 商品攝影 · 電商視覺
+    description: 棚拍單車隨身工具，打光突顯金屬質感與結構細節。
+    image: /assets%202/images/product-coloury-tool.jpg
     video: ""
     youtube: ""
     vertical: true
@@ -39,10 +55,18 @@ items:
     youtube: ""
     vertical: true
     link: ""
-  - title: DRAGON RACE D721｜產品主視覺
-    category: 廣告視覺 · 實車攝影
-    description: 實車搭配的新品主視覺，用於上市宣傳。
-    image: /assets/images/dragon-d721.jpg
+  - title: COLT 526R｜品牌主視覺
+    category: 廣告視覺 · 平面設計
+    description: 鍛造工藝與輕量化為主軸的新品主視覺，用於社群與通路宣傳。
+    image: /assets/images/colt-526r-drg.jpg
+    video: ""
+    youtube: ""
+    vertical: true
+    link: ""
+  - title: 重慶｜江岸夜色
+    category: 旅遊攝影 · 風景
+    description: 江邊步道與天際線，用長曝光留下城市的光。
+    image: /assets%202/images/travel-chongqing-night-2.jpg
     video: ""
     youtube: ""
     vertical: true
@@ -52,6 +76,22 @@ items:
     description: 記錄碟盤包裝與量產出貨的現場，用真實畫面建立信任。
     image: /assets/images/dragon-disc-video-poster.jpg
     video: /assets/videos/dragon-disc.mp4
+    youtube: ""
+    vertical: true
+    link: ""
+  - title: DRAGON RACE D721｜產品主視覺
+    category: 廣告視覺 · 實車攝影
+    description: 實車搭配的新品主視覺，用於上市宣傳。
+    image: /assets/images/dragon-d721.jpg
+    video: ""
+    youtube: ""
+    vertical: true
+    link: ""
+  - title: COLT X816｜產品視覺
+    category: 商品攝影 · 廣告視覺
+    description: 五軸 CNC 鍛造輪框的產品視覺，突顯金屬質感與細節。
+    image: /assets/images/colt-x816.jpg
+    video: ""
     youtube: ""
     vertical: true
     link: ""
