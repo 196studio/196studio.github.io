@@ -1,0 +1,160 @@
+---
+layout: null
+---
+{%- assign s = site.data.site -%}
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ s.seo_title | escape }}</title>
+<meta name="description" content="{{ s.intro | strip_newlines | escape }}">
+<meta property="og:title" content="{{ s.seo_title | escape }}">
+<meta property="og:description" content="{{ s.intro | strip_newlines | escape }}">
+{%- if s.hero_image != "" and s.hero_image %}
+<meta property="og:image" content="{{ s.hero_image | absolute_url }}">
+{%- endif %}
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{--accent:{{ s.accent | default: "#3FC4B2" }};--bg:#0E0F11;--card:#16181C;--line:#25282E;--muted:#A9ACB3;--text:#F2F2F0}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--text);font-family:'Noto Sans TC',system-ui,sans-serif}
+a{color:var(--accent)}a:hover{filter:brightness(1.25)}
+.wrap{max-width:1200px;margin:0 auto;padding-left:32px;padding-right:32px}
+.en{font-family:'Space Grotesk',sans-serif}
+.eyebrow{margin:0 0 8px;font-family:'Space Grotesk',sans-serif;font-size:14px;letter-spacing:.2em;color:var(--accent)}
+h2{margin:0 0 40px;font-size:40px;font-weight:900}
+.muted{color:var(--muted)}
+.grid{display:grid;gap:20px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:28px;display:flex;flex-direction:column;gap:12px}
+.card h3{margin:0;font-size:20px}
+.card p,.work p,.step p{margin:0;font-size:15px;line-height:1.7;color:var(--muted)}
+.ph{margin:0;position:relative;overflow:hidden;background:#1A1C20;border-radius:10px;display:flex;align-items:center;justify-content:center;color:#6E727A;font-size:14px}
+.ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.btn{display:inline-block;text-decoration:none;font-weight:700;padding:14px 28px;border-radius:6px;font-size:16px}
+.pill{border:1px solid #3A3D44;border-radius:999px;padding:8px 16px}
+@media (max-width:600px){.wrap{padding-left:20px;padding-right:20px}h2{font-size:30px}}
+</style>
+</head>
+<body>
+
+<header class="wrap" style="padding-top:24px;padding-bottom:24px;display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;align-items:center">
+<div class="en" style="font-weight:700;font-size:22px;letter-spacing:.04em">{{ s.brand | escape }}<span style="color:var(--accent)">.</span>WORKS</div>
+<nav style="display:flex;flex-wrap:wrap;gap:24px;font-size:15px">
+<a href="#services" style="color:#C9CBD0;text-decoration:none">服務</a>
+<a href="#works" style="color:#C9CBD0;text-decoration:none">作品</a>
+<a href="#process" style="color:#C9CBD0;text-decoration:none">合作流程</a>
+<a href="#contact" style="color:#C9CBD0;text-decoration:none">聯絡</a>
+</nav>
+</header>
+
+<section class="wrap" style="padding-top:64px;padding-bottom:80px;display:flex;flex-wrap:wrap;gap:48px;align-items:center">
+<div style="flex:1 1 480px;min-width:0;display:flex;flex-direction:column;gap:24px">
+<p class="eyebrow" style="margin:0">{{ s.eyebrow | escape }}</p>
+<h1 style="margin:0;font-size:clamp(40px,6vw,72px);line-height:1.15;font-weight:900">{{ s.headline | escape | newline_to_br }}</h1>
+<p class="muted" style="margin:0;font-size:18px;line-height:1.8;max-width:560px">{{ s.intro | escape }}</p>
+<div style="display:flex;flex-wrap:wrap;gap:16px;margin-top:8px">
+<a href="#works" class="btn" style="background:var(--accent);color:#111">看作品</a>
+<a href="#contact" class="btn" style="border:1px solid #3A3D44;color:var(--text);font-weight:500">聊聊合作</a>
+</div>
+</div>
+<figure class="ph" style="flex:1 1 420px;min-width:0;aspect-ratio:4/5;border-radius:12px">
+{%- if s.hero_image and s.hero_image != "" %}<img src="{{ s.hero_image | relative_url }}" alt="{{ s.brand | escape }} 代表作品">{% else %}主視覺：代表作品照片{% endif -%}
+</figure>
+</section>
+
+<section style="border-top:1px solid #22252A;border-bottom:1px solid #22252A">
+<div class="wrap grid" style="padding-top:32px;padding-bottom:32px;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:24px">
+{%- for st in s.stats %}
+<div><div class="en" style="font-size:36px;font-weight:700;color:var(--accent)">{{ st.number | escape }}</div><div class="muted" style="font-size:14px;margin-top:4px">{{ st.label | escape }}</div></div>
+{%- endfor %}
+</div>
+</section>
+
+<section id="services" class="wrap" style="padding-top:96px;padding-bottom:48px">
+<p class="eyebrow">SERVICES</p>
+<h2>我能幫你做什麼</h2>
+<div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(250px,1fr))">
+{%- for sv in s.services %}
+{%- assign i = forloop.index0 | modulo: 4 %}
+<div class="card">
+<svg aria-hidden="true" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" style="color:var(--accent)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+{%- case i -%}
+{%- when 0 -%}<path d="M4 8h3l2-3h6l2 3h3v11H4z"></path><circle cx="12" cy="13" r="3.5"></circle>
+{%- when 1 -%}<rect x="3" y="6" width="13" height="12" rx="2"></rect><path d="M16 10l5-3v10l-5-3z"></path>
+{%- when 2 -%}<rect x="5" y="3" width="14" height="18" rx="1.5"></rect><path d="M8 8h8M8 12h8M8 16h5"></path>
+{%- else -%}<path d="M4 19V9M10 19V5M16 19v-7M22 19H2"></path>
+{%- endcase -%}
+</svg>
+<h3>{{ sv.title | escape }}</h3>
+<p>{{ sv.description | escape }}</p>
+</div>
+{%- endfor %}
+</div>
+</section>
+
+<section id="works" class="wrap" style="padding-top:48px;padding-bottom:48px">
+<p class="eyebrow">SELECTED WORKS</p>
+<h2>精選作品</h2>
+<div class="grid" style="grid-template-columns:repeat(auto-fill,minmax(min(100%,320px),1fr));gap:28px;align-items:start">
+{%- for w in s.works %}
+<article class="work" style="display:flex;flex-direction:column;gap:14px">
+{%- assign yt = w.youtube | default: "" | strip -%}
+{%- assign vid = "" -%}
+{%- if yt contains "v=" -%}{%- assign vid = yt | split: "v=" | last | split: "&" | first -%}
+{%- elsif yt contains "youtu.be/" -%}{%- assign vid = yt | split: "youtu.be/" | last | split: "?" | first -%}
+{%- elsif yt contains "/shorts/" -%}{%- assign vid = yt | split: "/shorts/" | last | split: "?" | first -%}
+{%- elsif yt contains "/embed/" -%}{%- assign vid = yt | split: "/embed/" | last | split: "?" | first -%}
+{%- elsif yt contains "/live/" -%}{%- assign vid = yt | split: "/live/" | last | split: "?" | first -%}
+{%- elsif yt != "" and yt.size == 11 -%}{%- assign vid = yt -%}
+{%- endif -%}
+{%- if vid != "" -%}{%- assign vid = vid | split: "/" | first | split: "#" | first -%}{%- endif -%}
+{%- if vid == nil -%}{%- assign vid = "" -%}{%- endif %}
+{%- assign tall = false -%}
+{%- if vid != "" -%}{%- if w.vertical or yt contains "/shorts/" -%}{%- assign tall = true -%}{%- endif -%}{%- endif %}
+<figure class="ph" style="{% if tall %}width:min(100%,360px);aspect-ratio:9/16;margin-inline:auto{% elsif vid != "" %}width:100%;aspect-ratio:16/9{% else %}width:100%;aspect-ratio:4/3{% endif %}">
+{%- if vid != "" %}<iframe src="https://www.youtube-nocookie.com/embed/{{ vid | escape }}?rel=0" title="{{ w.title | escape }}" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen style="position:absolute;inset:0;width:100%;height:100%;border:0"></iframe>
+{%- elsif w.image and w.image != "" %}<img src="{{ w.image | relative_url }}" alt="{{ w.title | escape }}" loading="lazy">{% else %}{{ w.title | escape }}{% endif -%}
+</figure>
+<div style="font-size:13px;color:var(--accent);font-weight:700">{{ w.category | escape }}</div>
+<h3 style="margin:0;font-size:22px">{{ w.title | escape }}</h3>
+<p>{{ w.description | escape }}</p>
+{%- if w.link and w.link != "" %}<a href="{{ w.link | escape }}" target="_blank" rel="noopener" style="font-size:15px;font-weight:700">觀看作品 →</a>{% endif %}
+</article>
+{%- endfor %}
+</div>
+</section>
+
+<section id="process" class="wrap" style="padding-top:80px;padding-bottom:48px">
+<p class="eyebrow">PROCESS</p>
+<h2>合作流程</h2>
+<ol class="grid" style="list-style:none;margin:0;padding:0;grid-template-columns:repeat(auto-fit,minmax(220px,1fr))">
+{%- for p in s.process %}
+<li class="step" style="border-top:2px solid var(--accent);padding-top:20px"><div class="en muted" style="font-size:14px">{% if forloop.index < 10 %}0{% endif %}{{ forloop.index }}</div><h3 style="margin:8px 0;font-size:20px">{{ p.title | escape }}</h3><p>{{ p.description | escape }}</p></li>
+{%- endfor %}
+</ol>
+<div style="margin-top:48px;display:flex;flex-wrap:wrap;gap:12px;font-size:14px;color:#C9CBD0">
+{%- for g in s.gear %}<span class="pill">{{ g | escape }}</span>{% endfor %}
+</div>
+</section>
+
+<section id="contact" class="wrap" style="padding-top:80px;padding-bottom:96px">
+<div style="background:var(--card);border:1px solid var(--line);border-radius:16px;padding:56px 40px;display:flex;flex-wrap:wrap;gap:40px;justify-content:space-between;align-items:center">
+<div style="flex:1 1 420px;min-width:0">
+<h2 style="margin:0 0 12px;font-size:36px">{{ s.contact_title | escape }}</h2>
+<p class="muted" style="margin:0;font-size:17px;line-height:1.7">{{ s.contact_text | escape }}</p>
+</div>
+<div style="flex:0 1 360px;display:flex;flex-direction:column;gap:12px;font-size:16px">
+{%- if s.email != "" %}<div>Email：<a href="mailto:{{ s.email | escape }}">{{ s.email | escape }}</a></div>{% endif %}
+{%- if s.line_id != "" %}<div>LINE：{{ s.line_id | escape }}</div>{% endif %}
+{%- if s.phone != "" %}<div>電話：<a href="tel:{{ s.phone | remove: ' ' | remove: '-' | escape }}">{{ s.phone | escape }}</a></div>{% endif %}
+{%- if s.instagram != "" %}<div>Instagram：{% if s.instagram_url != "" %}<a href="{{ s.instagram_url | escape }}" target="_blank" rel="noopener">{{ s.instagram | escape }}</a>{% else %}{{ s.instagram | escape }}{% endif %}</div>{% endif %}
+</div>
+</div>
+<p style="margin:40px 0 0;text-align:center;font-size:13px;color:#7C8088">{{ s.footer | escape }}</p>
+</section>
+
+</body>
+</html>
