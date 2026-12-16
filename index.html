@@ -126,6 +126,9 @@ h2{margin:0 0 40px;font-size:40px;font-weight:900}
 <div style="font-size:13px;color:var(--accent);font-weight:700">{{ w.category | escape }}</div>
 <h3 style="margin:0;font-size:22px">{{ w.title | escape }}</h3>
 <p>{{ w.description | escape }}</p>
+{%- if w.gallery and w.gallery.size > 0 %}
+<div style="display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px">{% for g in w.gallery %}<a href="{{ g | relative_url }}" target="_blank" rel="noopener" aria-label="放大看第 {{ forloop.index }} 張" style="display:block;aspect-ratio:1/1;overflow:hidden;border-radius:6px;background:#1A1C20"><img src="{{ g | relative_url }}" alt="{{ w.title | escape }} 照片 {{ forloop.index }}" loading="lazy" style="width:100%;height:100%;object-fit:cover"></a>{% endfor %}</div>
+{%- endif %}
 {%- if w.link and w.link != "" %}<a href="{{ w.link | escape }}" target="_blank" rel="noopener" style="font-size:15px;font-weight:700">觀看作品 →</a>{% endif %}
 </article>
 {%- endfor %}
