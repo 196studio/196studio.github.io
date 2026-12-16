@@ -7,11 +7,27 @@ items:
     youtube: ""
     vertical: true
     link: ""
+  - title: 東京｜街頭人像
+    category: 人像攝影 · 後製調色
+    description: 利用午後斜射的光影與街邊鐵捲門，拍出自然又帶故事感的旅行人像。
+    image: /japan/tokyo-portrait.jpg
+    video: ""
+    youtube: ""
+    vertical: true
+    link: ""
   - title: 怪獸避震器｜品牌形象短影音
     category: 短影音剪輯 · 品牌形象
     description: 台灣自主研發製造的後避震器品牌。從腳本、拍攝到剪輯，用一支短片說清楚「怪獸是做什麼的」。
     image: /assets/images/monster-brand-video-poster.jpg
     video: /assets/videos/monster-brand.mp4
+    youtube: ""
+    vertical: true
+    link: ""
+  - title: 東京鐵塔｜城市街拍
+    category: 旅遊攝影 · 城市街拍
+    description: 以藍天與建築線條構圖，讓地標在城市街景中自然跳出來。
+    image: /japan/tokyo-tower.jpg
+    video: ""
     youtube: ""
     vertical: true
     link: ""
@@ -28,6 +44,14 @@ items:
     description: 新品上市前的直式預告短片，搭配社群限動與貼文同步曝光。
     image: /assets/images/colt-526r-video-poster.jpg
     video: /assets/videos/colt-526r.mp4
+    youtube: ""
+    vertical: true
+    link: ""
+  - title: 東京街景｜色調後製
+    category: 旅遊攝影 · 調色
+    description: 一條普通的住宅街道，透過構圖與調色呈現日系的乾淨質感。
+    image: /japan/tokyo-street.jpg
+    video: ""
     youtube: ""
     vertical: true
     link: ""
@@ -55,6 +79,14 @@ items:
     youtube: ""
     vertical: true
     link: ""
+  - title: TOKYO AUTUMN｜旅遊主視覺
+    category: 平面設計 · 旅遊攝影
+    description: 把旅拍照片延伸成字卡主視覺，可用於 VLOG 封面與社群貼文。
+    image: /japan/tokyo-autumn-title.jpg
+    video: ""
+    youtube: ""
+    vertical: true
+    link: ""
   - title: COLT 526R｜品牌主視覺
     category: 廣告視覺 · 平面設計
     description: 鍛造工藝與輕量化為主軸的新品主視覺，用於社群與通路宣傳。
@@ -76,6 +108,14 @@ items:
     description: 記錄碟盤包裝與量產出貨的現場，用真實畫面建立信任。
     image: /assets/images/dragon-disc-video-poster.jpg
     video: /assets/videos/dragon-disc.mp4
+    youtube: ""
+    vertical: true
+    link: ""
+  - title: 東京秋日｜銀杏特寫
+    category: 旅遊攝影 · 自然風景
+    description: 仰拍金黃銀杏與枝幹交錯的層次，留下秋天最濃的顏色。
+    image: /japan/tokyo-ginkgo-closeup.jpg
+    video: ""
     youtube: ""
     vertical: true
     link: ""
