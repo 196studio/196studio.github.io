@@ -116,8 +116,11 @@ h2{margin:0 0 40px;font-size:40px;font-weight:900}
 {%- if vid == nil -%}{%- assign vid = "" -%}{%- endif %}
 {%- assign tall = false -%}
 {%- if vid != "" -%}{%- if w.vertical or yt contains "/shorts/" -%}{%- assign tall = true -%}{%- endif -%}{%- endif %}
-<figure class="ph" style="{% if tall %}width:min(100%,360px);aspect-ratio:9/16;margin-inline:auto{% elsif vid != "" %}width:100%;aspect-ratio:16/9{% else %}width:100%;aspect-ratio:4/3{% endif %}">
-{%- if vid != "" %}<iframe src="https://www.youtube-nocookie.com/embed/{{ vid | escape }}?rel=0" title="{{ w.title | escape }}" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen style="position:absolute;inset:0;width:100%;height:100%;border:0"></iframe>
+{%- assign hasfile = false -%}{%- if w.video and w.video != "" -%}{%- assign hasfile = true -%}{%- endif -%}
+{%- if hasfile and vid == "" and w.vertical -%}{%- assign tall = true -%}{%- endif %}
+<figure class="ph" style="{% if tall %}width:min(100%,360px);aspect-ratio:9/16;margin-inline:auto{% elsif vid != "" or hasfile %}width:100%;aspect-ratio:16/9{% else %}width:100%;aspect-ratio:4/5{% endif %}">
+{%- if hasfile and vid == "" %}<video src="{{ w.video | relative_url }}"{% if w.image and w.image != "" %} poster="{{ w.image | relative_url }}"{% endif %} controls playsinline preload="metadata" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;background:#000"></video>
+{%- elsif vid != "" %}<iframe src="https://www.youtube-nocookie.com/embed/{{ vid | escape }}?rel=0" title="{{ w.title | escape }}" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen style="position:absolute;inset:0;width:100%;height:100%;border:0"></iframe>
 {%- elsif w.image and w.image != "" %}<img src="{{ w.image | relative_url }}" alt="{{ w.title | escape }}" loading="lazy">{% else %}{{ w.title | escape }}{% endif -%}
 </figure>
 <div style="font-size:13px;color:var(--accent);font-weight:700">{{ w.category | escape }}</div>
