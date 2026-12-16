@@ -1,9 +1,9 @@
 items:
-  - title: 老蕭炒飯｜店家形象短影音
-    category: 短影音剪輯 · 美食店家
-    description: 跟著老闆娘介紹招牌炒飯與用料，用親切的口吻拉近和客人的距離。
-    image: /assets%202/images/food-laoxiao-video-poster.jpg
-    video: /assets%202/videos/food-laoxiao.mp4
+  - title: AKA 歐陽｜職場搞笑短劇
+    category: 短影音剪輯 · 劇情企劃
+    description: 從腳本、拍攝到字幕剪輯，用職場搞笑短劇拉近品牌與粉絲的距離。
+    image: /update1/boss-lady-poster.jpg
+    video: /update1/boss-lady.mp4
     youtube: ""
     vertical: true
     link: ""
@@ -47,11 +47,11 @@ items:
     youtube: ""
     vertical: true
     link: ""
-  - title: 籃球比賽｜精華短片
+  - title: 職業籃球賽｜精華短片
     category: 運動紀錄 · 短影音
-    description: 場邊跟拍比賽節奏，剪成適合社群分享的精華短片。
-    image: /assets%202/images/sports-basketball-video-poster.jpg
-    video: /assets%202/videos/sports-basketball.mp4
+    description: 在職業籃球賽場邊捕捉快攻與關鍵瞬間，剪成節奏俐落的社群短片。
+    image: /update1/basketball-1031-poster.jpg
+    video: /update1/basketball-1031.mp4
     youtube: ""
     vertical: true
     link: ""
@@ -79,10 +79,10 @@ items:
     youtube: ""
     vertical: true
     link: ""
-  - title: COLOURY 單車工具｜商品攝影
-    category: 商品攝影 · 電商視覺
-    description: 棚拍單車隨身工具，打光突顯金屬質感與結構細節。
-    image: /assets%202/images/product-coloury-tool.jpg
+  - title: COLOURY 單車工具｜商品廣告視覺
+    category: 商品攝影 · 廣告視覺
+    description: 隨身單車工具的商品廣告圖，以手持情境帶出輕巧、好攜帶的賣點。
+    image: /update1/coloury-3.jpg
     video: ""
     youtube: ""
     vertical: true
@@ -111,19 +111,19 @@ items:
     youtube: ""
     vertical: true
     link: ""
-  - title: 重慶｜江岸夜色
-    category: 旅遊攝影 · 風景
-    description: 江邊步道與天際線，用長曝光留下城市的光。
-    image: /assets%202/images/travel-chongqing-night-2.jpg
+  - title: 東京鐵塔｜旅遊人像
+    category: 人像攝影 · 旅遊攝影
+    description: 以東京鐵塔為背景，抓住人物自然的笑容與動作，讓地標和人像同時成為畫面主角。
+    image: /update1/tokyo-tower-portrait.jpg
     video: ""
     youtube: ""
     vertical: true
     link: ""
-  - title: DRAGON RACE 碟盤｜量產紀錄短影音
-    category: 短影音剪輯 · 紀實
-    description: 記錄碟盤包裝與量產出貨的現場，用真實畫面建立信任。
-    image: /assets/images/dragon-disc-video-poster.jpg
-    video: /assets/videos/dragon-disc.mp4
+  - title: DRAGON RACE D721｜實車動態短影音
+    category: 短影音剪輯 · 實車拍攝
+    description: D721 鍛造輪框裝上 DRG 實車，透過動態跟拍與輪框特寫，呈現上車後的整體質感。
+    image: /update1/dragon-0930-poster.jpg
+    video: /update1/dragon-0930.mp4
     youtube: ""
     vertical: true
     link: ""
@@ -151,10 +151,10 @@ items:
     youtube: ""
     vertical: true
     link: ""
-  - title: DRAGON RACE MAMBA 碟盤｜產品視覺
-    category: 商品攝影 · 廣告視覺
-    description: 碟盤產品視覺，用於新品貼文與通路宣傳。
-    image: /assets/images/dragon-disc-mamba.jpg
+  - title: 怪獸 Z2 PRO 避震器｜社群貼文視覺
+    category: 商品視覺 · 社群貼文
+    description: 為 Z2 PRO 避震器設計的社群貼文主視覺，用乾淨的白底畫面清楚呈現產品結構與細節。
+    image: /update1/monster-z2pro-1028.jpg
     video: ""
     youtube: ""
     vertical: true
