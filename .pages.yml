@@ -3,56 +3,116 @@ media:
   output: /assets/images
 content:
   - name: site
-    label: 網站內容
+    label: "網站內容"
     type: file
     path: _data/site.yml
     fields:
-      - { name: accent, label: 主色（色碼，例如 #3FC4B2）, type: string }
-      - { name: brand, label: 左上角名字, type: string }
-      - { name: seo_title, label: 瀏覽器分頁標題, type: string }
-      - { name: eyebrow, label: 標語上方小字, type: string }
-      - { name: headline, label: 大標語（可換行）, type: text }
-      - { name: intro, label: 自我介紹, type: text }
-      - { name: hero_image, label: 開頭大圖（直式 4:5）, type: image }
+      - name: accent
+        label: "主色（色碼，例如 3FC4B2 前面加井字號）"
+        type: string
+      - name: brand
+        label: "左上角名字"
+        type: string
+      - name: seo_title
+        label: "瀏覽器分頁標題"
+        type: string
+      - name: eyebrow
+        label: "標語上方小字"
+        type: string
+      - name: headline
+        label: "大標語（可換行）"
+        type: text
+      - name: intro
+        label: "自我介紹"
+        type: text
+      - name: hero_image
+        label: "開頭大圖（直式 4:5）"
+        type: image
       - name: stats
-        label: 數字亮點
+        label: "數字亮點"
         type: object
-        list: { collapsible: { collapsed: true, summary: '{number} {label}' } }
+        list: true
         fields:
-          - { name: number, label: 數字, type: string }
-          - { name: label, label: 說明, type: string }
+          - name: number
+            label: "數字"
+            type: string
+          - name: label
+            label: "說明"
+            type: string
       - name: services
-        label: 服務項目
+        label: "服務項目"
         type: object
-        list: { collapsible: { collapsed: true, summary: '{title}' } }
+        list: true
         fields:
-          - { name: title, label: 標題, type: string }
-          - { name: description, label: 說明, type: text }
+          - name: title
+            label: "標題"
+            type: string
+          - name: description
+            label: "說明"
+            type: text
       - name: works
-        label: 精選作品
+        label: "精選作品"
         type: object
-        list: { collapsible: { collapsed: true, summary: '{title}' } }
+        list: true
         fields:
-          - { name: title, label: 作品名稱, type: string }
-          - { name: category, label: 類別, type: string }
-          - { name: description, label: 說明, type: text }
-          - { name: image, label: 作品圖（橫式 4:3）, type: image }
-          - { name: youtube, label: YouTube 影片網址（有填就播影片，取代作品圖）, type: string }
-          - { name: vertical, label: 直式影片（9:16）, type: boolean, default: true }
-          - { name: link, label: 影片或貼文連結（選填）, type: string }
+          - name: title
+            label: "作品名稱"
+            type: string
+          - name: category
+            label: "類別"
+            type: string
+          - name: description
+            label: "說明"
+            type: text
+          - name: image
+            label: "作品圖（橫式 4:3）"
+            type: image
+          - name: youtube
+            label: "YouTube 影片網址（有填就播影片，取代作品圖）"
+            type: string
+          - name: vertical
+            label: "直式影片（9:16）"
+            type: boolean
+            default: true
+          - name: link
+            label: "影片或貼文連結（選填）"
+            type: string
       - name: process
-        label: 合作流程
+        label: "合作流程"
         type: object
-        list: { collapsible: { collapsed: true, summary: '{index}. {title}' } }
+        list: true
         fields:
-          - { name: title, label: 步驟名稱, type: string }
-          - { name: description, label: 說明, type: text }
-      - { name: gear, label: 器材與工具, type: string, list: true }
-      - { name: contact_title, label: 聯絡區標題, type: string }
-      - { name: contact_text, label: 聯絡區說明, type: text }
-      - { name: email, label: Email, type: string }
-      - { name: line_id, label: LINE ID, type: string }
-      - { name: phone, label: 電話, type: string }
-      - { name: instagram, label: IG 帳號（顯示用）, type: string }
-      - { name: instagram_url, label: IG 網址, type: string }
-      - { name: footer, label: 頁尾文字, type: string }
+          - name: title
+            label: "步驟名稱"
+            type: string
+          - name: description
+            label: "說明"
+            type: text
+      - name: gear
+        label: "器材與工具"
+        type: string
+        list: true
+      - name: contact_title
+        label: "聯絡區標題"
+        type: string
+      - name: contact_text
+        label: "聯絡區說明"
+        type: text
+      - name: email
+        label: "Email"
+        type: string
+      - name: line_id
+        label: "LINE ID"
+        type: string
+      - name: phone
+        label: "電話"
+        type: string
+      - name: instagram
+        label: "IG 帳號（顯示用）"
+        type: string
+      - name: instagram_url
+        label: "IG 網址"
+        type: string
+      - name: footer
+        label: "頁尾文字"
+        type: string
