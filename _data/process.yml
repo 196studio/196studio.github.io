@@ -1,0 +1,14 @@
+steps:
+  - title: 需求訪談
+    description: 了解拍攝目的、時間地點，以及成品要用在哪裡。
+  - title: 企劃報價
+    description: 提出拍攝規劃、分鏡或流程表，確認內容與報價。
+  - title: 拍攝製作
+    description: 現場拍攝或素材接收，後製調色、剪輯、上字幕。
+  - title: 交付修改
+    description: 依平台尺寸輸出，提供修改，確認後完整交付。
+gear:
+  - Sony A7M4
+  - DaVinci Resolve 調色剪輯
+  - 直式短影音・橫式長片
+  - 可外出拍攝
