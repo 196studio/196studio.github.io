@@ -15,6 +15,22 @@ items:
     youtube: ""
     vertical: true
     link: ""
+  - title: 2025 台北國際自行車展｜單車喜客活動紀錄
+    category: 活動紀錄 · 展場攝影
+    description: 跟拍單車喜客在展場的互動與試乘，從人物、商品細節到展位氛圍完整記錄，照片可直接用於品牌社群與活動回顧。
+    image: /expo2025/expo-main.jpg
+    video: ""
+    youtube: ""
+    vertical: true
+    link: ""
+    gallery:
+      - /expo2025/expo-trainer.jpg
+      - /expo2025/expo-jersey-screen.jpg
+      - /expo2025/expo-bike-detail.jpg
+      - /expo2025/expo-helmets.jpg
+      - /expo2025/expo-wheel-portrait.jpg
+      - /expo2025/expo-bike-booth.jpg
+      - /expo2025/expo-jersey-logo.jpg
   - title: 怪獸避震器｜品牌形象短影音
     category: 短影音剪輯 · 品牌形象
     description: 台灣自主研發製造的後避震器品牌。從腳本、拍攝到剪輯，用一支短片說清楚「怪獸是做什麼的」。
