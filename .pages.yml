@@ -63,13 +63,48 @@ content:
           - name: description
             label: "說明"
             type: text
-  - name: works
-    label: "精選作品"
+  - name: videos
+    label: "影音作品"
     type: file
-    path: _data/works.yml
+    path: _data/videos.yml
     fields:
       - name: items
-        label: "精選作品"
+        label: "影音作品"
+        type: object
+        list: true
+        fields:
+          - name: title
+            label: "作品名稱"
+            type: string
+          - name: category
+            label: "類別"
+            type: string
+          - name: description
+            label: "說明"
+            type: text
+          - name: video
+            label: "影片檔 MP4（建議 20MB 以下）"
+            type: file
+          - name: youtube
+            label: "或 YouTube 網址（長片用這個）"
+            type: string
+          - name: image
+            label: "影片封面（選填，YouTube 可不放）"
+            type: image
+          - name: vertical
+            label: "直式影片 9:16（關掉＝橫式 16:9）"
+            type: boolean
+            default: true
+          - name: link
+            label: "外部連結（選填）"
+            type: string
+  - name: photos
+    label: "攝影作品"
+    type: file
+    path: _data/photos.yml
+    fields:
+      - name: items
+        label: "攝影作品"
         type: object
         list: true
         fields:
@@ -83,24 +118,18 @@ content:
             label: "說明"
             type: text
           - name: image
-            label: "作品圖（直式 4:5）／影片封面"
+            label: "主圖"
             type: image
-          - name: video
-            label: "作品影片 MP4（上傳到 videos 資料夾，建議 20MB 以下）"
-            type: file
           - name: gallery
-            label: "更多照片（相簿，可放多張）"
+            label: "相簿（可放多張）"
             type: image
             list: true
-          - name: youtube
-            label: "YouTube 影片網址（有填就播影片，取代作品圖）"
-            type: string
           - name: vertical
-            label: "直式（影片 9:16／照片 4:5）—關掉＝橫式"
+            label: "直式照片 4:5（關掉＝橫式 3:2）"
             type: boolean
             default: true
           - name: link
-            label: "影片或貼文連結（選填）"
+            label: "外部連結（選填）"
             type: string
   - name: process
     label: "合作流程"
