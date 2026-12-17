@@ -77,7 +77,7 @@ items:
     image: /assets%202/images/travel-chongqing-night-1.jpg
     video: ""
     youtube: ""
-    vertical: true
+    vertical: false
     link: ""
   - title: COLOURY 單車工具｜商品廣告視覺
     category: 商品攝影 · 廣告視覺
@@ -101,7 +101,7 @@ items:
     image: /japan/tokyo-autumn-title.jpg
     video: ""
     youtube: ""
-    vertical: true
+    vertical: false
     link: ""
   - title: COLT 526R｜品牌主視覺
     category: 廣告視覺 · 平面設計
