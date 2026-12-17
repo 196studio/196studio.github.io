@@ -202,10 +202,10 @@ h2{margin:0 0 40px;font-size:40px;font-weight:900}
 <p class="muted" style="margin:0;font-size:17px;line-height:1.7">{{ ct.text | escape }}</p>
 </div>
 <div style="flex:0 1 360px;display:flex;flex-direction:column;gap:12px;font-size:16px">
-{%- if ct.email != "" %}<div>Email：<a href="mailto:{{ ct.email | escape }}">{{ ct.email | escape }}</a></div>{% endif %}
-{%- if ct.line_id != "" %}<div>LINE：{{ ct.line_id | escape }}</div>{% endif %}
-{%- if ct.phone != "" %}<div>電話：<a href="tel:{{ ct.phone | remove: ' ' | remove: '-' | escape }}">{{ ct.phone | escape }}</a></div>{% endif %}
-{%- if ct.instagram != "" %}<div>Instagram：{% if ct.instagram_url != "" %}<a href="{{ ct.instagram_url | escape }}" target="_blank" rel="noopener">{{ ct.instagram | escape }}</a>{% else %}{{ ct.instagram | escape }}{% endif %}</div>{% endif %}
+{%- if ct.email and ct.email != "" %}<div>Email：<a href="mailto:{{ ct.email | escape }}">{{ ct.email | escape }}</a></div>{% endif %}
+{%- if ct.line_id and ct.line_id != "" %}<div>LINE：{{ ct.line_id | escape }}</div>{% endif %}
+{%- if ct.phone and ct.phone != "" %}<div>電話：<a href="tel:{{ ct.phone | remove: ' ' | remove: '-' | escape }}">{{ ct.phone | escape }}</a></div>{% endif %}
+{%- if ct.instagram and ct.instagram != "" %}<div>Instagram：{% if ct.instagram_url and ct.instagram_url != "" %}<a href="{{ ct.instagram_url | escape }}" target="_blank" rel="noopener">{{ ct.instagram | escape }}</a>{% else %}{{ ct.instagram | escape }}{% endif %}</div>{% endif %}
 </div>
 </div>
 <p style="margin:40px 0 0;text-align:center;font-size:13px;color:#7C8088">{{ cfg.footer | escape }}</p>
