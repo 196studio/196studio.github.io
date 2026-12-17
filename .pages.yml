@@ -96,7 +96,7 @@ content:
             label: "YouTube 影片網址（有填就播影片，取代作品圖）"
             type: string
           - name: vertical
-            label: "直式影片（9:16）"
+            label: "直式（影片 9:16／照片 4:5）—關掉＝橫式"
             type: boolean
             default: true
           - name: link
