@@ -1,0 +1,81 @@
+items:
+  - title: 臺師大百年校慶｜鐵騎環島紀錄短片
+    category: 活動紀錄 · 長影音剪輯
+    description: 國立臺灣師範大學百年校慶的機車環島活動，一路跟拍車隊與沿途風景，剪成完整的紀錄短片。
+    image: ""
+    video: ""
+    youtube: https://youtu.be/xweomAMb0Ck
+    vertical: false
+    link: ""
+  - title: 臺師大百年校慶｜鐵騎環島回顧影片
+    category: 活動紀錄 · 長影音剪輯
+    description: 以回顧的角度整理整趟環島旅程，用畫面與音樂串起參與者的回憶，適合活動結束後播放與分享。
+    image: ""
+    video: ""
+    youtube: https://youtu.be/04Cxf_rbQm8
+    vertical: false
+    link: ""
+  - title: 優品｜扭力工具商品影片
+    category: 商品動態 · 廣告影片
+    description: 以黑底打光與特寫運鏡呈現扭力工具的結構與刻度細節，橫式畫面適合官網與電商頁面播放。
+    image: /update2/youpin-0617-poster.jpg
+    video: /update2/youpin-0617.mp4
+    youtube: ""
+    vertical: false
+    link: ""
+  - title: AKA 歐陽｜職場搞笑短劇
+    category: 短影音剪輯 · 劇情企劃
+    description: 從腳本、拍攝到字幕剪輯，用職場搞笑短劇拉近品牌與粉絲的距離。
+    image: /update1/boss-lady-poster.jpg
+    video: /update1/boss-lady.mp4
+    youtube: ""
+    vertical: true
+    link: ""
+  - title: 臺師大運動防護與心理健康中心｜衛教訪談短片
+    category: 短影音剪輯 · 訪談企劃
+    description: 為臺師大運動防護與心理健康中心製作的直式訪談短片，以專業人員現身說明，搭配節奏字幕讓衛教內容更容易被看完。
+    image: /update2/ntnu-sport-0903-poster.jpg
+    video: /update2/ntnu-sport-0903.mp4
+    youtube: ""
+    vertical: true
+    link: ""
+  - title: 怪獸避震器｜品牌形象短影音
+    category: 短影音剪輯 · 品牌形象
+    description: 台灣自主研發製造的後避震器品牌。從腳本、拍攝到剪輯，用一支短片說清楚「怪獸是做什麼的」。
+    image: /assets/images/monster-brand-video-poster.jpg
+    video: /assets/videos/monster-brand.mp4
+    youtube: ""
+    vertical: true
+    link: ""
+  - title: 職業籃球賽｜精華短片
+    category: 運動紀錄 · 短影音
+    description: 在職業籃球賽場邊捕捉快攻與關鍵瞬間，剪成節奏俐落的社群短片。
+    image: /update1/basketball-1031-poster.jpg
+    video: /update1/basketball-1031.mp4
+    youtube: ""
+    vertical: true
+    link: ""
+  - title: COLT 526R｜鍛造輪框新品預告
+    category: 短影音剪輯 · 新品上市
+    description: 新品上市前的直式預告短片，搭配社群限動與貼文同步曝光。
+    image: /assets/images/colt-526r-video-poster.jpg
+    video: /assets/videos/colt-526r.mp4
+    youtube: ""
+    vertical: true
+    link: ""
+  - title: DRAGON RACE D67｜鍛造輪框短影音
+    category: 短影音剪輯 · 商品動態
+    description: 以光影與特寫呈現鍛造輪框的線條與質感。
+    image: /assets/images/dragon-d67-video-poster.jpg
+    video: /assets/videos/dragon-d67.mp4
+    youtube: ""
+    vertical: true
+    link: ""
+  - title: DRAGON RACE D721｜實車動態短影音
+    category: 短影音剪輯 · 實車拍攝
+    description: D721 鍛造輪框裝上 DRG 實車，透過動態跟拍與輪框特寫，呈現上車後的整體質感。
+    image: /update1/dragon-0930-poster.jpg
+    video: /update1/dragon-0930.mp4
+    youtube: ""
+    vertical: true
+    link: ""
