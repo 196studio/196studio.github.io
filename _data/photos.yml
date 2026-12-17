@@ -2,115 +2,99 @@ items:
   - title: 東京｜街頭人像
     category: 人像攝影 · 後製調色
     description: 利用午後斜射的光影與街邊鐵捲門，拍出自然又帶故事感的旅行人像。
-    image: /japan/tokyo-portrait.jpg
     vertical: true
-    link: ""
   - title: 2025 台北國際自行車展｜單車喜客活動紀錄
     category: 活動紀錄 · 展場攝影
     description: 跟拍單車喜客在展場的互動與試乘，從人物、商品細節到展位氛圍完整記錄，照片可直接用於品牌社群與活動回顧。
-    image: /expo2025/expo-main.jpg
-    vertical: true
-    link: ""
+    image: //expo2025/expo-main.jpg
     gallery:
-      - /expo2025/expo-trainer.jpg
-      - /expo2025/expo-jersey-screen.jpg
-      - /expo2025/expo-bike-detail.jpg
-      - /expo2025/expo-helmets.jpg
-      - /expo2025/expo-wheel-portrait.jpg
-      - /expo2025/expo-bike-booth.jpg
-      - /expo2025/expo-jersey-logo.jpg
+      - //expo2025/expo-trainer.jpg
+      - //expo2025/expo-jersey-screen.jpg
+      - //expo2025/expo-bike-detail.jpg
+      - //expo2025/expo-helmets.jpg
+      - //expo2025/expo-wheel-portrait.jpg
+      - //expo2025/expo-bike-booth.jpg
+      - //expo2025/expo-jersey-logo.jpg
+    vertical: true
   - title: 京都・奈良｜旅遊紀實攝影
     category: 旅遊攝影 · 紀實
     description: 從千本鳥居、金閣寺到東大寺，用寬幅構圖記錄京都與奈良的寺社、街景與夜色，點下方相簿可看更多。
-    image: /update2/kyoto-torii.jpg
-    vertical: false
-    link: ""
+    image: //update2/kyoto-torii.jpg
     gallery:
-      - /update2/kyoto-kinkakuji.jpg
-      - /update2/kyoto-shrine-gate.jpg
-      - /update2/kyoto-lanterns.jpg
-      - /update2/kyoto-night-lanterns.jpg
-      - /update2/kyoto-night-gate.jpg
-      - /update2/kyoto-roof.jpg
-      - /update2/nara-todaiji.jpg
-      - /update2/kyoto-food.jpg
-  - title: 2025 台北自行車展｜品牌展位攝影
-    category: 活動紀錄 · 展位攝影
+      - //update2/kyoto-kinkakuji.jpg
+      - //update2/kyoto-shrine-gate.jpg
+      - //update2/kyoto-lanterns.jpg
+      - //update2/kyoto-night-lanterns.jpg
+      - //update2/kyoto-night-gate.jpg
+      - //update2/kyoto-roof.jpg
+      - //update2/nara-todaiji.jpg
+      - //update2/kyoto-food.jpg
+    vertical: false
+  - title: 自行車展｜品牌展位攝影
+    category: 展位看板設計
     description: 以寬幅畫面記錄各品牌展位的陳列、商品細節與現場互動，適合品牌回顧、官網與新聞稿使用。
-    image: /update2/expo-h-booth.jpg
-    vertical: false
-    link: ""
+    image: /assets/LINE_ALBUM_2026台北展_260331_5.jpg
     gallery:
-      - /update2/expo-h-sign.jpg
-      - /update2/expo-h-talk.jpg
-      - /update2/expo-h-bike.jpg
-      - /update2/expo-h-psa.jpg
-      - /update2/expo-h-banners.jpg
-      - /update2/expo-h-pose.jpg
-      - /update2/expo-h-trainer.jpg
+      - //update2/expo-h-sign.jpg
+      - //update2/expo-h-talk.jpg
+      - //update2/expo-h-bike.jpg
+      - //update2/expo-h-psa.jpg
+      - //update2/expo-h-banners.jpg
+      - //update2/expo-h-pose.jpg
+      - //update2/expo-h-trainer.jpg
+    vertical: false
   - title: 東京鐵塔｜城市街拍
     category: 旅遊攝影 · 城市街拍
     description: 以藍天與建築線條構圖，讓地標在城市街景中自然跳出來。
-    image: /japan/tokyo-tower.jpg
+    image: //japan/tokyo-tower.jpg
     vertical: true
-    link: ""
   - title: 東京街景｜色調後製
     category: 旅遊攝影 · 調色
     description: 一條普通的住宅街道，透過構圖與調色呈現日系的乾淨質感。
-    image: /japan/tokyo-street.jpg
+    image: //japan/tokyo-street.jpg
     vertical: true
-    link: ""
   - title: 重慶｜城市夜景旅拍
     category: 旅遊攝影 · 城市夜景
     description: 旅途中記錄的山城夜色，霓虹與江景交織的城市風景。
-    image: /assets%202/images/travel-chongqing-night-1.jpg
+    image: //assets%202/images/travel-chongqing-night-1.jpg
     vertical: false
-    link: ""
   - title: COLOURY 單車工具｜商品廣告視覺
     category: 商品攝影 · 廣告視覺
     description: 隨身單車工具的商品廣告圖，以手持情境帶出輕巧、好攜帶的賣點。
-    image: /update1/coloury-3.jpg
+    image: //update1/coloury-3.jpg
     vertical: true
-    link: ""
   - title: TOKYO AUTUMN｜旅遊主視覺
     category: 平面設計 · 旅遊攝影
     description: 把旅拍照片延伸成字卡主視覺，可用於 VLOG 封面與社群貼文。
-    image: /japan/tokyo-autumn-title.jpg
+    image: //japan/tokyo-autumn-title.jpg
     vertical: false
-    link: ""
   - title: COLT 526R｜品牌主視覺
     category: 廣告視覺 · 平面設計
     description: 鍛造工藝與輕量化為主軸的新品主視覺，用於社群與通路宣傳。
     image: /assets/images/colt-526r-drg.jpg
     vertical: true
-    link: ""
   - title: 東京鐵塔｜旅遊人像
     category: 人像攝影 · 旅遊攝影
     description: 以東京鐵塔為背景，抓住人物自然的笑容與動作，讓地標和人像同時成為畫面主角。
-    image: /update1/tokyo-tower-portrait.jpg
+    image: //update1/tokyo-tower-portrait.jpg
     vertical: true
-    link: ""
   - title: 東京秋日｜銀杏特寫
     category: 旅遊攝影 · 自然風景
     description: 仰拍金黃銀杏與枝幹交錯的層次，留下秋天最濃的顏色。
-    image: /japan/tokyo-ginkgo-closeup.jpg
+    image: //japan/tokyo-ginkgo-closeup.jpg
     vertical: true
-    link: ""
   - title: DRAGON RACE D721｜產品主視覺
     category: 廣告視覺 · 實車攝影
     description: 實車搭配的新品主視覺，用於上市宣傳。
     image: /assets/images/dragon-d721.jpg
     vertical: true
-    link: ""
   - title: COLT X816｜產品視覺
     category: 商品攝影 · 廣告視覺
     description: 五軸 CNC 鍛造輪框的產品視覺，突顯金屬質感與細節。
     image: /assets/images/colt-x816.jpg
     vertical: true
-    link: ""
   - title: 怪獸 Z2 PRO 避震器｜社群貼文視覺
     category: 商品視覺 · 社群貼文
     description: 為 Z2 PRO 避震器設計的社群貼文主視覺，用乾淨的白底畫面清楚呈現產品結構與細節。
-    image: /update1/monster-z2pro-1028.jpg
+    image: //update1/monster-z2pro-1028.jpg
     vertical: true
-    link: ""
