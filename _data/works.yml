@@ -15,11 +15,27 @@ items:
     youtube: https://youtu.be/04Cxf_rbQm8
     vertical: false
     link: ""
+  - title: 優品｜扭力工具商品影片
+    category: 商品動態 · 廣告影片
+    description: 以黑底打光與特寫運鏡呈現扭力工具的結構與刻度細節，橫式畫面適合官網與電商頁面播放。
+    image: /update2/youpin-0617-poster.jpg
+    video: /update2/youpin-0617.mp4
+    youtube: ""
+    vertical: false
+    link: ""
   - title: AKA 歐陽｜職場搞笑短劇
     category: 短影音剪輯 · 劇情企劃
     description: 從腳本、拍攝到字幕剪輯，用職場搞笑短劇拉近品牌與粉絲的距離。
     image: /update1/boss-lady-poster.jpg
     video: /update1/boss-lady.mp4
+    youtube: ""
+    vertical: true
+    link: ""
+  - title: 臺師大運動防護與心理健康中心｜衛教訪談短片
+    category: 短影音剪輯 · 訪談企劃
+    description: 為臺師大運動防護與心理健康中心製作的直式訪談短片，以專業人員現身說明，搭配節奏字幕讓衛教內容更容易被看完。
+    image: /update2/ntnu-sport-0903-poster.jpg
+    video: /update2/ntnu-sport-0903.mp4
     youtube: ""
     vertical: true
     link: ""
@@ -47,6 +63,39 @@ items:
       - /expo2025/expo-wheel-portrait.jpg
       - /expo2025/expo-bike-booth.jpg
       - /expo2025/expo-jersey-logo.jpg
+  - title: 京都・奈良｜旅遊紀實攝影
+    category: 旅遊攝影 · 紀實
+    description: 從千本鳥居、金閣寺到東大寺，用寬幅構圖記錄京都與奈良的寺社、街景與夜色，點下方相簿可看更多。
+    image: /update2/kyoto-torii.jpg
+    video: ""
+    youtube: ""
+    vertical: false
+    link: ""
+    gallery:
+      - /update2/kyoto-kinkakuji.jpg
+      - /update2/kyoto-shrine-gate.jpg
+      - /update2/kyoto-lanterns.jpg
+      - /update2/kyoto-night-lanterns.jpg
+      - /update2/kyoto-night-gate.jpg
+      - /update2/kyoto-roof.jpg
+      - /update2/nara-todaiji.jpg
+      - /update2/kyoto-food.jpg
+  - title: 2025 台北自行車展｜品牌展位攝影
+    category: 活動紀錄 · 展位攝影
+    description: 以寬幅畫面記錄各品牌展位的陳列、商品細節與現場互動，適合品牌回顧、官網與新聞稿使用。
+    image: /update2/expo-h-booth.jpg
+    video: ""
+    youtube: ""
+    vertical: false
+    link: ""
+    gallery:
+      - /update2/expo-h-sign.jpg
+      - /update2/expo-h-talk.jpg
+      - /update2/expo-h-bike.jpg
+      - /update2/expo-h-psa.jpg
+      - /update2/expo-h-banners.jpg
+      - /update2/expo-h-pose.jpg
+      - /update2/expo-h-trainer.jpg
   - title: 怪獸避震器｜品牌形象短影音
     category: 短影音剪輯 · 品牌形象
     description: 台灣自主研發製造的後避震器品牌。從腳本、拍攝到剪輯，用一支短片說清楚「怪獸是做什麼的」。
