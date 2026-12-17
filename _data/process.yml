@@ -8,7 +8,5 @@ steps:
   - title: 交付修改
     description: 依平台尺寸輸出，提供修改，確認後完整交付。
 gear:
-  - Sony A7M4
-  - DaVinci Resolve 調色剪輯
   - 直式短影音・橫式長片
   - 可外出拍攝
