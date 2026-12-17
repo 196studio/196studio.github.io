@@ -38,6 +38,7 @@ h2{margin:0 0 40px;font-size:40px;font-weight:900}
 @media (max-width:600px){.wrap{padding-left:20px;padding-right:20px}h2{font-size:30px}}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 #contact a{text-underline-offset:6px;text-decoration-thickness:1px}
+.subhead{display:flex;align-items:center;gap:12px;margin:0 0 20px;font-size:18px;font-weight:700}.subhead span{font-family:'Space Grotesk',sans-serif;font-size:12px;letter-spacing:.2em;color:var(--muted);font-weight:500}.subhead::after{content:"";flex:1;height:1px;background:var(--line)}
 </style>
 </head>
 <body>
@@ -100,14 +101,16 @@ h2{margin:0 0 40px;font-size:40px;font-weight:900}
 </div>
 </section>
 
-<section id="videos" class="wrap" style="padding-top:48px;padding-bottom:48px">
+<section id="videos" class="wrap" style="padding-top:48px;padding-bottom:16px">
 <p class="eyebrow">VIDEO WORKS</p>
 <h2 style="margin-bottom:12px">影音作品</h2>
 <p class="muted" style="margin:0 0 36px;font-size:16px;line-height:1.7">品牌短影音、商品動態、劇情企劃與運動紀錄，按下播放即可觀看。</p>
-<div class="grid" style="grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:28px;align-items:start">
-{%- for w in site.data.works.items %}
-{%- assign isvid = false -%}{%- if w.video and w.video != "" -%}{%- assign isvid = true -%}{%- endif -%}{%- if w.youtube and w.youtube != "" -%}{%- assign isvid = true -%}{%- endif -%}
-{%- if isvid == true %}
+{%- assign n = 0 -%}{%- for w in site.data.works.items -%}{%- assign isvid = false -%}{%- if w.video and w.video != "" -%}{%- assign isvid = true -%}{%- endif -%}{%- if w.youtube and w.youtube != "" -%}{%- assign isvid = true -%}{%- endif -%}{%- if isvid == true and w.vertical -%}{%- assign n = n | plus: 1 -%}{%- endif -%}{%- endfor -%}
+{%- if n > 0 %}
+<h3 class="subhead">直式 <span>VERTICAL</span></h3>
+<div class="grid" style="grid-template-columns:repeat(auto-fill,minmax(min(100%,260px),1fr));gap:28px;align-items:start;margin-bottom:56px">
+{%- for w in site.data.works.items %}{%- assign isvid = false -%}{%- if w.video and w.video != "" -%}{%- assign isvid = true -%}{%- endif -%}{%- if w.youtube and w.youtube != "" -%}{%- assign isvid = true -%}{%- endif -%}
+{%- if isvid == true and w.vertical %}
 <article class="work" style="display:flex;flex-direction:column;gap:14px">
 {%- assign yt = w.youtube | default: "" | strip -%}
 {%- assign vid = "" -%}
@@ -124,7 +127,7 @@ h2{margin:0 0 40px;font-size:40px;font-weight:900}
 {%- if vid != "" -%}{%- if w.vertical or yt contains "/shorts/" -%}{%- assign tall = true -%}{%- endif -%}{%- endif %}
 {%- assign hasfile = false -%}{%- if w.video and w.video != "" -%}{%- assign hasfile = true -%}{%- endif -%}
 {%- if hasfile and vid == "" and w.vertical -%}{%- assign tall = true -%}{%- endif %}
-<figure class="ph" style="{% if tall %}width:min(100%,360px);aspect-ratio:9/16;margin-inline:auto{% elsif vid != "" or hasfile %}width:100%;aspect-ratio:16/9{% else %}width:100%;aspect-ratio:4/5{% endif %}">
+<figure class="ph" style="{% if tall %}width:min(100%,360px);aspect-ratio:9/16;margin-inline:auto{% elsif vid != "" or hasfile %}width:100%;aspect-ratio:16/9{% elsif w.vertical %}width:100%;aspect-ratio:4/5{% else %}width:100%;aspect-ratio:3/2{% endif %}">
 {%- if hasfile and vid == "" %}<video src="{{ w.video | relative_url }}"{% if w.image and w.image != "" %} poster="{{ w.image | relative_url }}"{% endif %} controls playsinline preload="metadata" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;background:#000"></video>
 {%- elsif vid != "" %}<iframe src="https://www.youtube-nocookie.com/embed/{{ vid | escape }}?rel=0" title="{{ w.title | escape }}" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen style="position:absolute;inset:0;width:100%;height:100%;border:0"></iframe>
 {%- elsif w.image and w.image != "" %}<img src="{{ w.image | relative_url }}" alt="{{ w.title | escape }}" loading="lazy">{% else %}{{ w.title | escape }}{% endif -%}
@@ -140,16 +143,58 @@ h2{margin:0 0 40px;font-size:40px;font-weight:900}
 {%- endif %}
 {%- endfor %}
 </div>
+{%- endif %}
+{%- assign n = 0 -%}{%- for w in site.data.works.items -%}{%- assign isvid = false -%}{%- if w.video and w.video != "" -%}{%- assign isvid = true -%}{%- endif -%}{%- if w.youtube and w.youtube != "" -%}{%- assign isvid = true -%}{%- endif -%}{%- if isvid == true and w.vertical != true -%}{%- assign n = n | plus: 1 -%}{%- endif -%}{%- endfor -%}
+{%- if n > 0 %}
+<h3 class="subhead">橫式 <span>HORIZONTAL</span></h3>
+<div class="grid" style="grid-template-columns:repeat(auto-fill,minmax(min(100%,420px),1fr));gap:28px;align-items:start;margin-bottom:56px">
+{%- for w in site.data.works.items %}{%- assign isvid = false -%}{%- if w.video and w.video != "" -%}{%- assign isvid = true -%}{%- endif -%}{%- if w.youtube and w.youtube != "" -%}{%- assign isvid = true -%}{%- endif -%}
+{%- if isvid == true and w.vertical != true %}
+<article class="work" style="display:flex;flex-direction:column;gap:14px">
+{%- assign yt = w.youtube | default: "" | strip -%}
+{%- assign vid = "" -%}
+{%- if yt contains "v=" -%}{%- assign vid = yt | split: "v=" | last | split: "&" | first -%}
+{%- elsif yt contains "youtu.be/" -%}{%- assign vid = yt | split: "youtu.be/" | last | split: "?" | first -%}
+{%- elsif yt contains "/shorts/" -%}{%- assign vid = yt | split: "/shorts/" | last | split: "?" | first -%}
+{%- elsif yt contains "/embed/" -%}{%- assign vid = yt | split: "/embed/" | last | split: "?" | first -%}
+{%- elsif yt contains "/live/" -%}{%- assign vid = yt | split: "/live/" | last | split: "?" | first -%}
+{%- elsif yt != "" and yt.size == 11 -%}{%- assign vid = yt -%}
+{%- endif -%}
+{%- if vid != "" -%}{%- assign vid = vid | split: "/" | first | split: "#" | first -%}{%- endif -%}
+{%- if vid == nil -%}{%- assign vid = "" -%}{%- endif %}
+{%- assign tall = false -%}
+{%- if vid != "" -%}{%- if w.vertical or yt contains "/shorts/" -%}{%- assign tall = true -%}{%- endif -%}{%- endif %}
+{%- assign hasfile = false -%}{%- if w.video and w.video != "" -%}{%- assign hasfile = true -%}{%- endif -%}
+{%- if hasfile and vid == "" and w.vertical -%}{%- assign tall = true -%}{%- endif %}
+<figure class="ph" style="{% if tall %}width:min(100%,360px);aspect-ratio:9/16;margin-inline:auto{% elsif vid != "" or hasfile %}width:100%;aspect-ratio:16/9{% elsif w.vertical %}width:100%;aspect-ratio:4/5{% else %}width:100%;aspect-ratio:3/2{% endif %}">
+{%- if hasfile and vid == "" %}<video src="{{ w.video | relative_url }}"{% if w.image and w.image != "" %} poster="{{ w.image | relative_url }}"{% endif %} controls playsinline preload="metadata" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;background:#000"></video>
+{%- elsif vid != "" %}<iframe src="https://www.youtube-nocookie.com/embed/{{ vid | escape }}?rel=0" title="{{ w.title | escape }}" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen style="position:absolute;inset:0;width:100%;height:100%;border:0"></iframe>
+{%- elsif w.image and w.image != "" %}<img src="{{ w.image | relative_url }}" alt="{{ w.title | escape }}" loading="lazy">{% else %}{{ w.title | escape }}{% endif -%}
+</figure>
+<div style="font-size:13px;color:var(--accent);font-weight:700">{{ w.category | escape }}</div>
+<h3 style="margin:0;font-size:22px">{{ w.title | escape }}</h3>
+<p>{{ w.description | escape }}</p>
+{%- if w.gallery and w.gallery.size > 0 %}
+<div style="display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px">{% for g in w.gallery %}<a href="{{ g | relative_url }}" target="_blank" rel="noopener" aria-label="放大看第 {{ forloop.index }} 張" style="display:block;aspect-ratio:1/1;overflow:hidden;border-radius:6px;background:#1A1C20"><img src="{{ g | relative_url }}" alt="{{ w.title | escape }} 照片 {{ forloop.index }}" loading="lazy" style="width:100%;height:100%;object-fit:cover"></a>{% endfor %}</div>
+{%- endif %}
+{%- if w.link and w.link != "" %}<a href="{{ w.link | escape }}" target="_blank" rel="noopener" style="font-size:15px;font-weight:700">觀看作品 →</a>{% endif %}
+</article>
+{%- endif %}
+{%- endfor %}
+</div>
+{%- endif %}
 </section>
 
-<section id="photos" class="wrap" style="padding-top:48px;padding-bottom:48px">
+<section id="photos" class="wrap" style="padding-top:48px;padding-bottom:16px">
 <p class="eyebrow">PHOTO WORKS</p>
 <h2 style="margin-bottom:12px">攝影作品</h2>
 <p class="muted" style="margin:0 0 36px;font-size:16px;line-height:1.7">人像、旅拍、活動紀錄、商品攝影與廣告視覺，點相簿小圖可看大圖。</p>
-<div class="grid" style="grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:28px;align-items:start">
-{%- for w in site.data.works.items %}
-{%- assign isvid = false -%}{%- if w.video and w.video != "" -%}{%- assign isvid = true -%}{%- endif -%}{%- if w.youtube and w.youtube != "" -%}{%- assign isvid = true -%}{%- endif -%}
-{%- if isvid != true %}
+{%- assign n = 0 -%}{%- for w in site.data.works.items -%}{%- assign isvid = false -%}{%- if w.video and w.video != "" -%}{%- assign isvid = true -%}{%- endif -%}{%- if w.youtube and w.youtube != "" -%}{%- assign isvid = true -%}{%- endif -%}{%- if isvid == false and w.vertical -%}{%- assign n = n | plus: 1 -%}{%- endif -%}{%- endfor -%}
+{%- if n > 0 %}
+<h3 class="subhead">直式 <span>VERTICAL</span></h3>
+<div class="grid" style="grid-template-columns:repeat(auto-fill,minmax(min(100%,260px),1fr));gap:28px;align-items:start;margin-bottom:56px">
+{%- for w in site.data.works.items %}{%- assign isvid = false -%}{%- if w.video and w.video != "" -%}{%- assign isvid = true -%}{%- endif -%}{%- if w.youtube and w.youtube != "" -%}{%- assign isvid = true -%}{%- endif -%}
+{%- if isvid == false and w.vertical %}
 <article class="work" style="display:flex;flex-direction:column;gap:14px">
 {%- assign yt = w.youtube | default: "" | strip -%}
 {%- assign vid = "" -%}
@@ -166,7 +211,7 @@ h2{margin:0 0 40px;font-size:40px;font-weight:900}
 {%- if vid != "" -%}{%- if w.vertical or yt contains "/shorts/" -%}{%- assign tall = true -%}{%- endif -%}{%- endif %}
 {%- assign hasfile = false -%}{%- if w.video and w.video != "" -%}{%- assign hasfile = true -%}{%- endif -%}
 {%- if hasfile and vid == "" and w.vertical -%}{%- assign tall = true -%}{%- endif %}
-<figure class="ph" style="{% if tall %}width:min(100%,360px);aspect-ratio:9/16;margin-inline:auto{% elsif vid != "" or hasfile %}width:100%;aspect-ratio:16/9{% else %}width:100%;aspect-ratio:4/5{% endif %}">
+<figure class="ph" style="{% if tall %}width:min(100%,360px);aspect-ratio:9/16;margin-inline:auto{% elsif vid != "" or hasfile %}width:100%;aspect-ratio:16/9{% elsif w.vertical %}width:100%;aspect-ratio:4/5{% else %}width:100%;aspect-ratio:3/2{% endif %}">
 {%- if hasfile and vid == "" %}<video src="{{ w.video | relative_url }}"{% if w.image and w.image != "" %} poster="{{ w.image | relative_url }}"{% endif %} controls playsinline preload="metadata" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;background:#000"></video>
 {%- elsif vid != "" %}<iframe src="https://www.youtube-nocookie.com/embed/{{ vid | escape }}?rel=0" title="{{ w.title | escape }}" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen style="position:absolute;inset:0;width:100%;height:100%;border:0"></iframe>
 {%- elsif w.image and w.image != "" %}<img src="{{ w.image | relative_url }}" alt="{{ w.title | escape }}" loading="lazy">{% else %}{{ w.title | escape }}{% endif -%}
@@ -182,6 +227,46 @@ h2{margin:0 0 40px;font-size:40px;font-weight:900}
 {%- endif %}
 {%- endfor %}
 </div>
+{%- endif %}
+{%- assign n = 0 -%}{%- for w in site.data.works.items -%}{%- assign isvid = false -%}{%- if w.video and w.video != "" -%}{%- assign isvid = true -%}{%- endif -%}{%- if w.youtube and w.youtube != "" -%}{%- assign isvid = true -%}{%- endif -%}{%- if isvid == false and w.vertical != true -%}{%- assign n = n | plus: 1 -%}{%- endif -%}{%- endfor -%}
+{%- if n > 0 %}
+<h3 class="subhead">橫式 <span>HORIZONTAL</span></h3>
+<div class="grid" style="grid-template-columns:repeat(auto-fill,minmax(min(100%,420px),1fr));gap:28px;align-items:start;margin-bottom:56px">
+{%- for w in site.data.works.items %}{%- assign isvid = false -%}{%- if w.video and w.video != "" -%}{%- assign isvid = true -%}{%- endif -%}{%- if w.youtube and w.youtube != "" -%}{%- assign isvid = true -%}{%- endif -%}
+{%- if isvid == false and w.vertical != true %}
+<article class="work" style="display:flex;flex-direction:column;gap:14px">
+{%- assign yt = w.youtube | default: "" | strip -%}
+{%- assign vid = "" -%}
+{%- if yt contains "v=" -%}{%- assign vid = yt | split: "v=" | last | split: "&" | first -%}
+{%- elsif yt contains "youtu.be/" -%}{%- assign vid = yt | split: "youtu.be/" | last | split: "?" | first -%}
+{%- elsif yt contains "/shorts/" -%}{%- assign vid = yt | split: "/shorts/" | last | split: "?" | first -%}
+{%- elsif yt contains "/embed/" -%}{%- assign vid = yt | split: "/embed/" | last | split: "?" | first -%}
+{%- elsif yt contains "/live/" -%}{%- assign vid = yt | split: "/live/" | last | split: "?" | first -%}
+{%- elsif yt != "" and yt.size == 11 -%}{%- assign vid = yt -%}
+{%- endif -%}
+{%- if vid != "" -%}{%- assign vid = vid | split: "/" | first | split: "#" | first -%}{%- endif -%}
+{%- if vid == nil -%}{%- assign vid = "" -%}{%- endif %}
+{%- assign tall = false -%}
+{%- if vid != "" -%}{%- if w.vertical or yt contains "/shorts/" -%}{%- assign tall = true -%}{%- endif -%}{%- endif %}
+{%- assign hasfile = false -%}{%- if w.video and w.video != "" -%}{%- assign hasfile = true -%}{%- endif -%}
+{%- if hasfile and vid == "" and w.vertical -%}{%- assign tall = true -%}{%- endif %}
+<figure class="ph" style="{% if tall %}width:min(100%,360px);aspect-ratio:9/16;margin-inline:auto{% elsif vid != "" or hasfile %}width:100%;aspect-ratio:16/9{% elsif w.vertical %}width:100%;aspect-ratio:4/5{% else %}width:100%;aspect-ratio:3/2{% endif %}">
+{%- if hasfile and vid == "" %}<video src="{{ w.video | relative_url }}"{% if w.image and w.image != "" %} poster="{{ w.image | relative_url }}"{% endif %} controls playsinline preload="metadata" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;background:#000"></video>
+{%- elsif vid != "" %}<iframe src="https://www.youtube-nocookie.com/embed/{{ vid | escape }}?rel=0" title="{{ w.title | escape }}" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen style="position:absolute;inset:0;width:100%;height:100%;border:0"></iframe>
+{%- elsif w.image and w.image != "" %}<img src="{{ w.image | relative_url }}" alt="{{ w.title | escape }}" loading="lazy">{% else %}{{ w.title | escape }}{% endif -%}
+</figure>
+<div style="font-size:13px;color:var(--accent);font-weight:700">{{ w.category | escape }}</div>
+<h3 style="margin:0;font-size:22px">{{ w.title | escape }}</h3>
+<p>{{ w.description | escape }}</p>
+{%- if w.gallery and w.gallery.size > 0 %}
+<div style="display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px">{% for g in w.gallery %}<a href="{{ g | relative_url }}" target="_blank" rel="noopener" aria-label="放大看第 {{ forloop.index }} 張" style="display:block;aspect-ratio:1/1;overflow:hidden;border-radius:6px;background:#1A1C20"><img src="{{ g | relative_url }}" alt="{{ w.title | escape }} 照片 {{ forloop.index }}" loading="lazy" style="width:100%;height:100%;object-fit:cover"></a>{% endfor %}</div>
+{%- endif %}
+{%- if w.link and w.link != "" %}<a href="{{ w.link | escape }}" target="_blank" rel="noopener" style="font-size:15px;font-weight:700">觀看作品 →</a>{% endif %}
+</article>
+{%- endif %}
+{%- endfor %}
+</div>
+{%- endif %}
 </section>
 
 <section id="process" class="wrap" style="padding-top:80px;padding-bottom:48px">
