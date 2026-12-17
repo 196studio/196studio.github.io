@@ -105,12 +105,12 @@ h2{margin:0 0 40px;font-size:40px;font-weight:900}
 <p class="eyebrow">VIDEO WORKS</p>
 <h2 style="margin-bottom:12px">影音作品</h2>
 <p class="muted" style="margin:0 0 36px;font-size:16px;line-height:1.7">品牌短影音、商品動態、劇情企劃與運動紀錄，按下播放即可觀看。</p>
-{%- assign n = 0 -%}{%- for w in site.data.works.items -%}{%- assign isvid = false -%}{%- if w.video and w.video != "" -%}{%- assign isvid = true -%}{%- endif -%}{%- if w.youtube and w.youtube != "" -%}{%- assign isvid = true -%}{%- endif -%}{%- if isvid == true and w.vertical -%}{%- assign n = n | plus: 1 -%}{%- endif -%}{%- endfor -%}
+{%- assign n = 0 -%}{%- for w in site.data.videos.items -%}{%- assign isvid = false -%}{%- if w.video and w.video != "" -%}{%- assign isvid = true -%}{%- endif -%}{%- if w.youtube and w.youtube != "" -%}{%- assign isvid = true -%}{%- endif -%}{%- if w.vertical -%}{%- assign n = n | plus: 1 -%}{%- endif -%}{%- endfor -%}
 {%- if n > 0 %}
 <h3 class="subhead">直式 <span>VERTICAL</span></h3>
 <div class="grid" style="grid-template-columns:repeat(auto-fill,minmax(min(100%,260px),1fr));gap:28px;align-items:start;margin-bottom:56px">
-{%- for w in site.data.works.items %}{%- assign isvid = false -%}{%- if w.video and w.video != "" -%}{%- assign isvid = true -%}{%- endif -%}{%- if w.youtube and w.youtube != "" -%}{%- assign isvid = true -%}{%- endif -%}
-{%- if isvid == true and w.vertical %}
+{%- for w in site.data.videos.items %}{%- assign isvid = false -%}{%- if w.video and w.video != "" -%}{%- assign isvid = true -%}{%- endif -%}{%- if w.youtube and w.youtube != "" -%}{%- assign isvid = true -%}{%- endif -%}
+{%- if w.vertical %}
 <article class="work" style="display:flex;flex-direction:column;gap:14px">
 {%- assign yt = w.youtube | default: "" | strip -%}
 {%- assign vid = "" -%}
@@ -144,12 +144,12 @@ h2{margin:0 0 40px;font-size:40px;font-weight:900}
 {%- endfor %}
 </div>
 {%- endif %}
-{%- assign n = 0 -%}{%- for w in site.data.works.items -%}{%- assign isvid = false -%}{%- if w.video and w.video != "" -%}{%- assign isvid = true -%}{%- endif -%}{%- if w.youtube and w.youtube != "" -%}{%- assign isvid = true -%}{%- endif -%}{%- if isvid == true and w.vertical != true -%}{%- assign n = n | plus: 1 -%}{%- endif -%}{%- endfor -%}
+{%- assign n = 0 -%}{%- for w in site.data.videos.items -%}{%- assign isvid = false -%}{%- if w.video and w.video != "" -%}{%- assign isvid = true -%}{%- endif -%}{%- if w.youtube and w.youtube != "" -%}{%- assign isvid = true -%}{%- endif -%}{%- if w.vertical != true -%}{%- assign n = n | plus: 1 -%}{%- endif -%}{%- endfor -%}
 {%- if n > 0 %}
 <h3 class="subhead">橫式 <span>HORIZONTAL</span></h3>
 <div class="grid" style="grid-template-columns:repeat(auto-fill,minmax(min(100%,420px),1fr));gap:28px;align-items:start;margin-bottom:56px">
-{%- for w in site.data.works.items %}{%- assign isvid = false -%}{%- if w.video and w.video != "" -%}{%- assign isvid = true -%}{%- endif -%}{%- if w.youtube and w.youtube != "" -%}{%- assign isvid = true -%}{%- endif -%}
-{%- if isvid == true and w.vertical != true %}
+{%- for w in site.data.videos.items %}{%- assign isvid = false -%}{%- if w.video and w.video != "" -%}{%- assign isvid = true -%}{%- endif -%}{%- if w.youtube and w.youtube != "" -%}{%- assign isvid = true -%}{%- endif -%}
+{%- if w.vertical != true %}
 <article class="work" style="display:flex;flex-direction:column;gap:14px">
 {%- assign yt = w.youtube | default: "" | strip -%}
 {%- assign vid = "" -%}
@@ -189,12 +189,12 @@ h2{margin:0 0 40px;font-size:40px;font-weight:900}
 <p class="eyebrow">PHOTO WORKS</p>
 <h2 style="margin-bottom:12px">攝影作品</h2>
 <p class="muted" style="margin:0 0 36px;font-size:16px;line-height:1.7">人像、旅拍、活動紀錄、商品攝影與廣告視覺，點相簿小圖可看大圖。</p>
-{%- assign n = 0 -%}{%- for w in site.data.works.items -%}{%- assign isvid = false -%}{%- if w.video and w.video != "" -%}{%- assign isvid = true -%}{%- endif -%}{%- if w.youtube and w.youtube != "" -%}{%- assign isvid = true -%}{%- endif -%}{%- if isvid == false and w.vertical -%}{%- assign n = n | plus: 1 -%}{%- endif -%}{%- endfor -%}
+{%- assign n = 0 -%}{%- for w in site.data.photos.items -%}{%- assign isvid = false -%}{%- if w.video and w.video != "" -%}{%- assign isvid = true -%}{%- endif -%}{%- if w.youtube and w.youtube != "" -%}{%- assign isvid = true -%}{%- endif -%}{%- if w.vertical -%}{%- assign n = n | plus: 1 -%}{%- endif -%}{%- endfor -%}
 {%- if n > 0 %}
 <h3 class="subhead">直式 <span>VERTICAL</span></h3>
 <div class="grid" style="grid-template-columns:repeat(auto-fill,minmax(min(100%,260px),1fr));gap:28px;align-items:start;margin-bottom:56px">
-{%- for w in site.data.works.items %}{%- assign isvid = false -%}{%- if w.video and w.video != "" -%}{%- assign isvid = true -%}{%- endif -%}{%- if w.youtube and w.youtube != "" -%}{%- assign isvid = true -%}{%- endif -%}
-{%- if isvid == false and w.vertical %}
+{%- for w in site.data.photos.items %}{%- assign isvid = false -%}{%- if w.video and w.video != "" -%}{%- assign isvid = true -%}{%- endif -%}{%- if w.youtube and w.youtube != "" -%}{%- assign isvid = true -%}{%- endif -%}
+{%- if w.vertical %}
 <article class="work" style="display:flex;flex-direction:column;gap:14px">
 {%- assign yt = w.youtube | default: "" | strip -%}
 {%- assign vid = "" -%}
@@ -228,12 +228,12 @@ h2{margin:0 0 40px;font-size:40px;font-weight:900}
 {%- endfor %}
 </div>
 {%- endif %}
-{%- assign n = 0 -%}{%- for w in site.data.works.items -%}{%- assign isvid = false -%}{%- if w.video and w.video != "" -%}{%- assign isvid = true -%}{%- endif -%}{%- if w.youtube and w.youtube != "" -%}{%- assign isvid = true -%}{%- endif -%}{%- if isvid == false and w.vertical != true -%}{%- assign n = n | plus: 1 -%}{%- endif -%}{%- endfor -%}
+{%- assign n = 0 -%}{%- for w in site.data.photos.items -%}{%- assign isvid = false -%}{%- if w.video and w.video != "" -%}{%- assign isvid = true -%}{%- endif -%}{%- if w.youtube and w.youtube != "" -%}{%- assign isvid = true -%}{%- endif -%}{%- if w.vertical != true -%}{%- assign n = n | plus: 1 -%}{%- endif -%}{%- endfor -%}
 {%- if n > 0 %}
 <h3 class="subhead">橫式 <span>HORIZONTAL</span></h3>
 <div class="grid" style="grid-template-columns:repeat(auto-fill,minmax(min(100%,420px),1fr));gap:28px;align-items:start;margin-bottom:56px">
-{%- for w in site.data.works.items %}{%- assign isvid = false -%}{%- if w.video and w.video != "" -%}{%- assign isvid = true -%}{%- endif -%}{%- if w.youtube and w.youtube != "" -%}{%- assign isvid = true -%}{%- endif -%}
-{%- if isvid == false and w.vertical != true %}
+{%- for w in site.data.photos.items %}{%- assign isvid = false -%}{%- if w.video and w.video != "" -%}{%- assign isvid = true -%}{%- endif -%}{%- if w.youtube and w.youtube != "" -%}{%- assign isvid = true -%}{%- endif -%}
+{%- if w.vertical != true %}
 <article class="work" style="display:flex;flex-direction:column;gap:14px">
 {%- assign yt = w.youtube | default: "" | strip -%}
 {%- assign vid = "" -%}
