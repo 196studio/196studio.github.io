@@ -1,6 +1,6 @@
 media:
   input: .
-  output: /
+  output: ""
 content:
   - name: settings
     label: "基本設定"
