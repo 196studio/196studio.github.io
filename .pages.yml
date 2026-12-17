@@ -1,6 +1,6 @@
 media:
-  input: assets
-  output: /assets
+  input: .
+  output: /
 content:
   - name: settings
     label: "基本設定"
